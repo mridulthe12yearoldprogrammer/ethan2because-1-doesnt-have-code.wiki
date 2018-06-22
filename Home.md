@@ -1,0 +1,3 @@
+ hi guys this is mridul krishna mishra,a student of class seventh,studying in dlf public school.
+
+this is my first github project and i hope that u will like it....
